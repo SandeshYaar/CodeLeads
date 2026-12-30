@@ -1,0 +1,15 @@
+{
+  "short_name": "Leading1",
+  "name": "Leading1 B2B Lead Scraper",
+  "icons": [
+    {
+      "src": "/Codehtml.logo.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "display": "standalone"
+}

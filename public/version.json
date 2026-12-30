@@ -1,0 +1,16 @@
+{
+  "latestVersion": "1.0.0",
+  "minSupportedVersion": "1.0.0",
+  "releaseDate": "2026-08-26",
+  "downloadUrl": "https://leading1.in/download/Leading1-Setup.exe",
+  "portableUrl": "https://leading1.in/download/Leading1-Portable.exe",
+  "mandatory": false,
+  "releaseNotes": [
+    "✨ Multi-Zone Whole Area Sweeper with 100-250+ leads per city query",
+    "🚀 Offline cascading dropdown database with instant country, state, and city search",
+    "🔒 Enhanced Data Preservation Engine: zero data loss across all updates",
+    "⚡ High-speed Playwright backend scraper with automatic process spawning",
+    "📊 Built-in CRM Pipeline with 1-click CSV/JSON backup and export"
+  ],
+  "dataSafetyNotice": "100% Safe Update: All your scraped leads, CRM history, notes, unlocked states, and API keys are stored in your persistent user directory and will NEVER be deleted or overwritten."
+}

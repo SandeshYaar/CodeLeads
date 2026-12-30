@@ -1,0 +1,7 @@
+{
+  "name": "Leading1",
+  "description": "An interactive high-performance business extraction engine ",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

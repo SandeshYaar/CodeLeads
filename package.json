@@ -1,0 +1,100 @@
+{
+  "name": "leading1-software",
+  "productName": "Leading1",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Free, open-source Google Maps lead scraper, local-first B2B CRM, and Ollama AI sales closer by SandeshYaar.",
+  "license": "MIT",
+  "author": "Sandesh Agrawal (SandeshYaar) <https://linktr.ee/sandesh.agrawal>",
+  "homepage": "https://github.com/SandeshYaar/Leading1#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SandeshYaar/Leading1.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SandeshYaar/Leading1/issues"
+  },
+  "keywords": [
+    "google-maps-scraper",
+    "lead-generation",
+    "b2b-leads",
+    "crm",
+    "open-source",
+    "playwright",
+    "ollama",
+    "whatsapp-outreach",
+    "cold-calling",
+    "electron",
+    "sales-automation",
+    "local-first"
+  ],
+  "main": "electron/main.cjs",
+  "type": "module",
+  "scripts": {
+    "setup": "npm install && npx playwright install chromium && node scripts/setup-ollama.mjs",
+    "setup:ai": "node scripts/setup-ollama.mjs",
+    "dev": "vite",
+    "devv": "vite --host localhost --port 4000",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "node server/index.js",
+    "start": "concurrently \"npm run server\" \"npm run dev\"",
+    "electron:dev": "concurrently \"npm run server\" \"vite\" \"wait-on tcp:4000 && electron .\"",
+    "electron:build": "vite build && electron-builder --win"
+  },
+  "dependencies": {
+    "@google/genai": "^1.34.0",
+    "@supabase/supabase-js": "^2.112.4",
+    "cors": "^2.8.6",
+    "country-state-city": "^3.2.1",
+    "express": "^5.2.1",
+    "firebase": "^10.8.0",
+    "helmet": "^8.3.0",
+    "jspdf": "^4.2.1",
+    "lucide-react": "^0.344.0",
+    "mongodb": "^6.3.0",
+    "playwright": "^1.62.1",
+    "razorpay": "^2.9.8",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "resend": "^6.25.0",
+    "three": "^0.185.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.56",
+    "@types/react-dom": "^18.2.19",
+    "@types/three": "^0.185.4",
+    "@vitejs/plugin-react": "^4.2.1",
+    "concurrently": "^10.0.5",
+    "electron": "^43.4.1",
+    "electron-builder": "^26.15.3",
+    "typescript": "^5.2.2",
+    "vite": "^5.1.4",
+    "wait-on": "^9.1.0"
+  },
+  "build": {
+    "appId": "com.leading1.app",
+    "productName": "Leading1",
+    "directories": {
+      "output": "dist_electron"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "server/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "Leading1"
+    }
+  }
+}
